@@ -1,0 +1,216 @@
+[
+  {
+    "name": "Dopamine",
+    "guides": {
+      "sideload": "/installing-dopamine/",
+      "trollstore": "/installing-dopamine-trollstore/"
+    },
+    "downloadUrl": "https://github.com/opa334/Dopamine/releases/latest/download/Dopamine.ipa"
+  },
+  {
+    "name": "Amethyst",
+    "iconOverride": "https://raw.githubusercontent.com/staturnzz/amethyst/refs/heads/main/logo.png",
+    "guides": {
+      "sideload": "/installing-amethyst/"
+    },
+    "downloadUrl": "https://github.com/staturnzz/amethyst/releases/latest/download/Amethyst.ipa"
+  },
+  {
+    "name": "Odyssey",
+    "guides": {
+      "sideload": "/installing-odyssey/"
+    },
+    "downloadUrl": "https://github.com/Odyssey-Team/Odyssey/releases/latest/download/Odyssey-1.4.3.ipa"
+  },
+  {
+    "name": "Taurine",
+    "guides": {
+      "trollstore": "/installing-taurine/"
+    },
+    "downloadUrl": "https://github.com/Odyssey-Team/Taurine/releases/latest/download/Taurine.1.1.7-3.ipa"
+  },
+  {
+    "name": "Chimera",
+    "guides": {
+      "sideload": "/installing-chimera/"
+    },
+    "downloads": [
+      {
+        "url": "https://jailbreaks.app/cdn/ipas/ChimeraPatch-resigned.ipa",
+        "minVersion": "12.3",
+        "maxVersion": "12.3.2",
+        "socs": ["A7", "A8", "A8X"]
+      },
+      {
+        "url": "https://jailbreaks.app/cdn/ipas/ChimeraPatch-resigned.ipa",
+        "minVersion": "12.4.1",
+        "maxVersion": "12.5.8",
+        "socs": ["A7", "A8", "A8X"]
+      },
+      {
+        "url": "https://github.com/coolstar/electra-ipas/raw/master/chimera/1.6.5-12.2-12.5.ipa",
+        "minVersion": "12.2",
+        "maxVersion": "12.5.8"
+      },
+      {
+        "url": "https://github.com/coolstar/electra-ipas/raw/master/chimera/1.6.5-12.0-12.5.ipa",
+        "minVersion": "12.0",
+        "maxVersion": "12.1.4"
+      }
+    ]
+  },
+  {
+    "name": "Electra",
+    "guides": {
+      "sideload": "/installing-electra/"
+    },
+    "downloadUrl": "https://github.com/coolstar/electra-ipas/raw/master/Electra1141-2.0.ipa"
+  },
+  {
+    "name": "Socket",
+    "iconOverride": "https://raw.githubusercontent.com/staturnzz/socket/main/icon.png",
+    "guides": {
+      "sideload": "/installing-socket/"
+    },
+    "downloadUrl": "https://github.com/staturnzz/socket/releases/latest/download/socket.ipa"
+  },
+  {
+    "name": "doubleh3lix",
+    "guides": {
+      "sideload": "/installing-doubleh3lix-ipa/"
+    },
+    "downloadUrl": "https://doubleh3lix.tihmstar.net/ipa/doubleH3lix-RC8.ipa"
+  },
+  {
+    "name": "Meridian",
+    "guides": {
+      "sideload": "/installing-meridian-ipa/"
+    },
+    "downloadUrl": "https://github.com/PsychoTea/MeridianJB/releases/latest/download/Meridian-v0.9-007.ipa"
+  },
+  {
+    "name": "sockH3lix",
+    "guides": {
+      "sideload": "/installing-sockh3lix/"
+    },
+    "downloadUrl": "https://github.com/SongXiaoXi/sockH3lix/releases/latest/download/sockH3lix.ipa"
+  },
+  {
+    "name": "Phœnix",
+    "guides": {
+      "sideload": "/installing-phoenix/"
+    },
+    "downloadUrl": "https://phoenixpwn.com/Phoenix6.ipa"
+  },
+  {
+    "name": "kok3shi9",
+    "guides": {
+      "sideload": "/installing-kok3shi9/"
+    },
+    "downloadUrl": "https://web.archive.org/web/20250831054016/https://kok3shidoll.github.io/download/kokeshi/v5/kok3shi9_v5.0.3.ipa"
+  },
+  {
+    "name": "Pangu933",
+    "guides": {
+      "sideload": "/installing-pangu933/"
+    },
+    "downloadUrl": "https://web.archive.org/web/20170214021020/http://dl.pangu.25pp.com/jb/NvwaStone_1.1.ipa"
+  },
+  {
+    "name": "unc0ver",
+    "guides": {
+      "sideload": "/installing-unc0ver/",
+      "trollstore": "/installing-unc0ver-trollstore/"
+    },
+    "downloads": [
+      {
+        "url": "https://unc0ver.dev/downloads/8.0.2/9e44edfbfd1905cadf23c3b9ad1d5bed683ce061/unc0ver_Release_8.0.2.ipa",
+        "minVersion": "14.6",
+        "maxVersion": "14.8",
+        "socs": ["A12", "A13"],
+        "deviceTypes": ["iPhone"]
+      },
+      {
+        "url": "https://unc0ver.dev/downloads/8.0.2/9e44edfbfd1905cadf23c3b9ad1d5bed683ce061/unc0ver_Release_8.0.2.ipa",
+        "minVersion": "12.5.6",
+        "maxVersion": "12.5.8"
+      },
+      {
+        "url": "https://unc0ver.dev/downloads/7.0.2/11c3f7b0eea806ba3cac975f74dcc2cc4e916bac/unc0ver_Release_7.0.2.ipa",
+        "minVersion": "12.5.5",
+        "maxVersion": "12.5.5"
+      },
+      {
+        "url": "https://unc0ver.dev/downloads/6.1.1/decf7c36cc08118dc83ba455f8ca42e0e3cf354c/unc0ver_Release_6.1.1.ipa",
+        "minVersion": "13.5.1",
+        "maxVersion": "14.3"
+      },
+      {
+        "url": "https://unc0ver.dev/downloads/6.1.1/decf7c36cc08118dc83ba455f8ca42e0e3cf354c/unc0ver_Release_6.1.1.ipa",
+        "minVersion": "12.4.9",
+        "maxVersion": "12.5.4"
+      },
+      {
+        "url": "https://unc0ver.dev/downloads/5.3.1/72004596b31ba3eae886ac6cc781725879d3b7a4/unc0ver_5.3.1.ipa",
+        "minVersion": "13.0",
+        "maxVersion": "13.5"
+      },
+      {
+        "url": "https://unc0ver.dev/downloads/5.3.1/72004596b31ba3eae886ac6cc781725879d3b7a4/unc0ver_5.3.1.ipa",
+        "minVersion": "11.0",
+        "maxVersion": "12.4.8"
+      }
+    ]
+  },
+  {
+    "name": "EverPwnage",
+    "iconOverride": "https://jailbreaks.app/cdn/images/EverPwnage.png",
+    "guides": {
+      "sideload": "/installing-everpwnage/"
+    },
+    "downloadUrl": "https://github.com/LukeZGD/EverPwnage/releases/latest/download/EverPwnage-v2.0.3.ipa"
+  },
+  {
+    "name": "wtfis",
+    "iconOverride": "https://raw.githubusercontent.com/TheRealClarity/wtfis/main/wtfis/Assets.xcassets/AppIcon.appiconset/68876810-1024.png",
+    "guides": {
+      "sideload": "/installing-wtfis/"
+    },
+    "downloadUrl": "https://github.com/TheRealClarity/wtfis/releases/latest/download/wtfis-1.0-b2.ipa"
+  },
+  {
+    "name": "Home Depot",
+    "guides": {
+      "sideload": "/installing-homedepot/"
+    },
+    "downloads": [
+      {
+        "url": "https://web.archive.org/web/20240121141909/http://wall.supplies/MixtapePlayerRC3.ipa",
+        "minVersion": "9.1",
+        "maxVersion": "9.3.4"
+      }
+    ]
+  },
+  {
+    "name": "etasonJB",
+    "guides": {
+      "sideload": "/installing-etasonjb/"
+    },
+    "downloadUrl": "https://etasonjb.tihmstar.net/ipa/etasonJB-RC5.ipa"
+  },
+  {
+    "name": "XinaA15",
+    "iconOverride": "https://raw.githubusercontent.com/liu-congcong/IPAInstaller/main/icon.png",
+    "guides": {
+      "trollstore": "/installing-xinaa15/"
+    },
+    "downloadUrl": "https://zhuxinlang.github.io/XinaA12.2.1.5.2.ipa"
+  },
+  {
+    "name": "Def1nit3lyN0tAJa1lbr3akTool",
+    "guides": {
+      "trollstore": "/installing-notajb/"
+    },
+    "downloadUrl": "https://github.com/KpwnZ/Def1nit3lyN0tAJa1lbr3akTool/releases/latest/download/Def1nit3lyN0tAJa1lbr3akTool.ipa"
+  }
+]

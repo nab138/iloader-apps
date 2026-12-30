@@ -1,0 +1,173 @@
+[
+  {
+    "name": "TrollInstallerX",
+    "guide": "/installing-trollstore-trollinstallerx/",
+    "downloads": [
+      {
+        "url": "https://github.com/alfiecg24/TrollInstallerX/releases/latest/download/TrollInstallerX-20D50.ipa",
+        "builds": ["20D50"],
+        "productTypes": ["iPhone14,7", "iPhone14,8"]
+      },
+      {
+        "url": "https://github.com/alfiecg24/TrollInstallerX/releases/latest/download/TrollInstallerX.ipa",
+        "minVersion": "14.0",
+        "maxVersion": "14.8.1",
+        "archs": ["arm64"],
+        "excludeBuilds": ["18A5301v"]
+      },
+      {
+        "url": "https://github.com/alfiecg24/TrollInstallerX/releases/latest/download/TrollInstallerX.ipa",
+        "minVersion": "15.5",
+        "maxVersion": "15.5",
+        "allowBeta": false,
+        "socs": ["A9", "A9X", "A10", "A10X", "A11"]
+      },
+      {
+        "url": "https://github.com/alfiecg24/TrollInstallerX/releases/latest/download/TrollInstallerX.ipa",
+        "minVersion": "15.6",
+        "maxVersion": "15.8.6",
+        "socs": ["A9", "A9X", "A10", "A10X", "A11"],
+        "excludeBuilds": ["19G5027e", "19G5037d", "19G5046d"]
+      },
+      {
+        "url": "https://github.com/alfiecg24/TrollInstallerX/releases/latest/download/TrollInstallerX.ipa",
+        "minVersion": "15.7",
+        "maxVersion": "15.8.6",
+        "archs": ["arm64e"]
+      },
+      {
+        "url": "https://github.com/alfiecg24/TrollInstallerX/releases/latest/download/TrollInstallerX.ipa",
+        "minVersion": "16.0",
+        "maxVersion": "16.6.1",
+        "archs": ["arm64"]
+      },
+      {
+        "url": "https://github.com/alfiecg24/TrollInstallerX/releases/latest/download/TrollInstallerX.ipa",
+        "minVersion": "16.0",
+        "maxVersion": "16.6.1",
+        "archs": ["arm64e"],
+        "excludeBuilds": [
+          "20A5283p",
+          "20A5303i",
+          "20A5312g",
+          "20A5312j",
+          "20A5328h",
+          "20A5339d"
+        ]
+      },
+      {
+        "url": "https://github.com/alfiecg24/TrollInstallerX/releases/latest/download/TrollInstallerX.ipa",
+        "builds": [
+          "21A5248v",
+          "21A5268h",
+          "21A5277h",
+          "21A5277j",
+          "21A5291h",
+          "21A5291j"
+        ],
+        "archs": ["arm64"]
+      }
+    ]
+  },
+  {
+    "name": "TrollInstallerMDC",
+    "guide": "/installing-trollstore-trollinstallermdc/",
+    "downloads": [
+      {
+        "url": "https://dhinakg.github.io/files/apps/TrollInstallerMDC/TrollInstallerMDC.ipa",
+        "minVersion": "15.5",
+        "maxVersion": "15.5",
+        "allowBeta": false,
+        "socs": ["A8", "A8X"]
+      },
+      {
+        "url": "https://dhinakg.github.io/files/apps/TrollInstallerMDC/TrollInstallerMDC.ipa",
+        "minVersion": "15.6",
+        "maxVersion": "15.7.1",
+        "socs": ["A8", "A8X"],
+        "excludeBuilds": ["19G5027e", "19G5037d", "19G5046d"]
+      }
+    ]
+  },
+  {
+    "name": "TrollHelperOTA",
+    "guide": "/installing-trollstore-trollhelperota/",
+    "downloads": [
+      {
+        "minVersion": "14.0",
+        "maxVersion": "14.8.1",
+        "archs": ["arm64e"],
+        "excludeBuilds": ["18A5301v"]
+      },
+      {
+        "minVersion": "15.0",
+        "maxVersion": "15.4.1",
+        "archs": ["arm64"]
+      },
+      {
+        "minVersion": "15.5",
+        "maxVersion": "15.5",
+        "betaOnly": true,
+        "archs": ["arm64"]
+      },
+      {
+        "builds": ["19G5027e", "19G5037d", "19G5046d"],
+        "archs": ["arm64"]
+      },
+      {
+        "minVersion": "15.0",
+        "maxVersion": "15.6.1",
+        "archs": ["arm64e"]
+      },
+      {
+        "builds": [
+          "20A5283p",
+          "20A5303i",
+          "20A5312g",
+          "20A5312j",
+          "20A5328h",
+          "20A5339d"
+        ],
+        "archs": ["arm64e"]
+      }
+    ]
+  },
+  {
+    "name": "TrollRestore",
+    "guide": "/installing-trollstore-trollrestore/",
+    "downloads": [
+      {
+        "minVersion": "15.7.2",
+        "maxVersion": "15.8.6",
+        "socs": ["A8", "A8X"]
+      },
+      {
+        "minVersion": "15.8.7",
+        "maxVersion": "15.8.8",
+        "archs": ["arm64"]
+      },
+      {
+        "builds": ["20H18"],
+        "archs": ["arm64", "arm64e"]
+      },
+      {
+        "minVersion": "17.0",
+        "maxVersion": "17.0",
+        "archs": ["arm64e"]
+      },
+      {
+        "minVersion": "17.0",
+        "maxVersion": "17.0",
+        "archs": ["arm64"],
+        "excludeBuilds": [
+          "21A5248v",
+          "21A5268h",
+          "21A5277h",
+          "21A5277j",
+          "21A5291h",
+          "21A5291j"
+        ]
+      }
+    ]
+  }
+]
