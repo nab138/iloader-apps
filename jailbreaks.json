@@ -200,7 +200,7 @@
   },
   {
     "name": "XinaA15",
-    "iconOverride": "https://raw.githubusercontent.com/liu-congcong/IPAInstaller/main/icon.png",
+    "iconOverride": "https://zhuxinlang.github.io/img/logo.png",
     "guides": {
       "trollstore": "/installing-xinaa15/"
     },
